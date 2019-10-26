@@ -1,4 +1,4 @@
-## Introduction
+## Typhoon Url Signer
 
 Typhoon Url Signer is a package that signs and validates URLs with ease.
 You can make secure URLs for your files and any kind of URLs that you want so that no one can access them without permission.

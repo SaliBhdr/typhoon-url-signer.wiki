@@ -1,6 +1,4 @@
-## Installation
-
-#### Install with Composer
+#### Install via Composer
 ```sh
  $ composer require salibhdr/typhoon-url-signer
 ```
